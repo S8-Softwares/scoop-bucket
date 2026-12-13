@@ -1,0 +1,27 @@
+{
+    "version": "1.0.1",
+    "description": "Game overlay for Windows: frame rate and frame time, CPU, GPU, memory, network and battery in one click-through panel.",
+    "homepage": "https://s8-software.pages.dev/visor",
+    "license": "Freeware",
+    "notes": [
+        "One self-contained exe: no installer, no driver and no administrator rights.",
+        "Settings live in settings.json beside the exe, or in %LOCALAPPDATA%\\Visor when that folder is read-only."
+    ],
+    "url": "https://pub-3627ccf61aa04d8b98f6998e00bead5a.r2.dev/Visor-1.0.1-win64.zip",
+    "hash": "653eac3ef928f8af96457a7db9c6bd45a19327d77126d03276b37eaa8199ef8c",
+    "extract_dir": "Visor-1.0.1-win64",
+    "bin": "Visor.exe",
+    "shortcuts": [
+        [
+            "Visor.exe",
+            "Visor"
+        ]
+    ],
+    "checkver": {
+        "url": "https://s8-software.pages.dev/data/s8overlay.json",
+        "jsonpath": "$.latest.version"
+    },
+    "autoupdate": {
+        "url": "https://pub-3627ccf61aa04d8b98f6998e00bead5a.r2.dev/Visor-$version-win64.zip"
+    }
+}
