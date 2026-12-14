@@ -1,5 +1,5 @@
 {
-    "version": "1.4",
+    "version": "1.5",
     "description": "Screen recorder for Windows: any window, a whole display or a region, as H.264 video or PNG/TGA image sequences. Several sources at once, GPU encoding, audio, no account.",
     "homepage": "https://s8-software.pages.dev/rec-cap",
     "license": "Freeware",
@@ -7,9 +7,9 @@
         "One file: ffmpeg is inside the exe, so there is nothing else to install.",
         "Settings live in settings.json beside the exe, or in %LOCALAPPDATA%\\RecCap when that folder is read-only."
     ],
-    "url": "https://pub-3627ccf61aa04d8b98f6998e00bead5a.r2.dev/RecCap-1.4-win64.zip",
-    "hash": "8d45d93317ba056a50eaa959a19bcc3d3cd8fa314bbb39ea2987e02eac9a4333",
-    "extract_dir": "RecCap-1.4-win64",
+    "url": "https://pub-3627ccf61aa04d8b98f6998e00bead5a.r2.dev/RecCap-1.5-win64.zip",
+    "hash": "4e8c57aae4df1798e1899226b3ed833a50d84a3fb66713fb7d2d0575698a2c3e",
+    "extract_dir": "RecCap-1.5-win64",
     "bin": "RecCap.exe",
     "shortcuts": [
         [
