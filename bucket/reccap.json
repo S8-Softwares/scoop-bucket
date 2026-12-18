@@ -8,7 +8,7 @@
         "Settings live in settings.json beside the exe, or in %LOCALAPPDATA%\\RecCap when that folder is read-only."
     ],
     "url": "https://pub-3627ccf61aa04d8b98f6998e00bead5a.r2.dev/RecCap-1.4-win64.zip",
-    "hash": "520f4a39b46a28fc6118fb7f109fa7beccdcc0af4c0fd6549ca4ef1f34ba8501",
+    "hash": "c76e24627ce7396f3084c7441243b1b1da6c31e2679da1122b4011f62ec9717a",
     "extract_dir": "RecCap-1.4-win64",
     "bin": "RecCap.exe",
     "shortcuts": [
